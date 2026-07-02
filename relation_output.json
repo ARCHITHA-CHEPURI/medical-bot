@@ -1,0 +1,3229 @@
+{
+    "relationships": [
+        {
+            "source": "allergen",
+            "relation": "trigger",
+            "target": "response"
+        },
+        {
+            "source": "dermatitis",
+            "relation": "call",
+            "target": "allergy"
+        },
+        {
+            "source": "which",
+            "relation": "include",
+            "target": "acute"
+        },
+        {
+            "source": "symptoms",
+            "relation": "include:1",
+            "target": "Redness"
+        },
+        {
+            "source": "What",
+            "relation": "trigger",
+            "target": "Conditions"
+        },
+        {
+            "source": "triggers",
+            "relation": "allergens",
+            "target": "factors"
+        },
+        {
+            "source": "Preservatives",
+            "relation": "allergens",
+            "target": "factors"
+        },
+        {
+            "source": "urticaria",
+            "relation": "involve",
+            "target": "symptoms"
+        },
+        {
+            "source": "urticaria",
+            "relation": "have",
+            "target": "symptoms"
+        },
+        {
+            "source": "allergies",
+            "relation": "affect",
+            "target": "1"
+        },
+        {
+            "source": "Eczema",
+            "relation": "affect",
+            "target": "adults"
+        },
+        {
+            "source": "%",
+            "relation": "affect",
+            "target": "%"
+        },
+        {
+            "source": "hives",
+            "relation": "affect",
+            "target": "%"
+        },
+        {
+            "source": "billion",
+            "relation": "cost",
+            "target": "States"
+        },
+        {
+            "source": "billion",
+            "relation": "cost",
+            "target": "billion"
+        },
+        {
+            "source": "estimate",
+            "relation": "include",
+            "target": "costs"
+        },
+        {
+            "source": "costs",
+            "relation": "include",
+            "target": "visits"
+        },
+        {
+            "source": "costs",
+            "relation": "include",
+            "target": "workdays"
+        },
+        {
+            "source": "hives",
+            "relation": "cost",
+            "target": "million"
+        },
+        {
+            "source": "Brief",
+            "relation": "diagnose",
+            "target": "conditions"
+        },
+        {
+            "source": "designations",
+            "relation": "imply",
+            "target": "expression"
+        },
+        {
+            "source": "CONTENTS",
+            "relation": "strengthen",
+            "target": "diagnosis"
+        },
+        {
+            "source": "CONTENTS",
+            "relation": "strengthen",
+            "target": "Steps"
+        },
+        {
+            "source": "numbers",
+            "relation": "have",
+            "target": "access"
+        },
+        {
+            "source": "that",
+            "relation": "promote",
+            "target": "detection"
+        },
+        {
+            "source": "planners",
+            "relation": "understand",
+            "target": "difference"
+        },
+        {
+            "source": "that",
+            "relation": "seek",
+            "target": "cancer"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "empowerment"
+        },
+        {
+            "source": "that",
+            "relation": "fit",
+            "target": "situations"
+        },
+        {
+            "source": "governments",
+            "relation": "address",
+            "target": "barriers"
+        },
+        {
+            "source": "identi",
+            "relation": "fye",
+            "target": "investments"
+        },
+        {
+            "source": "we",
+            "relation": "achieve",
+            "target": "targets"
+        },
+        {
+            "source": "number",
+            "relation": "exceed",
+            "target": "those"
+        },
+        {
+            "source": "WHO",
+            "relation": "develop",
+            "target": "modules"
+        },
+        {
+            "source": "module",
+            "relation": "introduce",
+            "target": "approaches"
+        },
+        {
+            "source": "that",
+            "relation": "enable",
+            "target": "identification"
+        },
+        {
+            "source": "that",
+            "relation": "affect",
+            "target": "part"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "registries"
+        },
+        {
+            "source": "system",
+            "relation": "have",
+            "target": "capacity"
+        },
+        {
+            "source": "Strategies",
+            "relation": "need",
+            "target": "action"
+        },
+        {
+            "source": "Millions",
+            "relation": "develop",
+            "target": "cancer"
+        },
+        {
+            "source": "strategies",
+            "relation": "reach",
+            "target": "populations"
+        },
+        {
+            "source": "Detecting",
+            "relation": "enable",
+            "target": "treatment"
+        },
+        {
+            "source": "Plan",
+            "relation": "provide",
+            "target": "list"
+        },
+        {
+            "source": "makers",
+            "relation": "understand",
+            "target": "diagnosis"
+        },
+        {
+            "source": "Detecting",
+            "relation": "require",
+            "target": "understanding"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "symptoms"
+        },
+        {
+            "source": "majority",
+            "relation": "have",
+            "target": "disease"
+        },
+        {
+            "source": "process",
+            "relation": "include",
+            "target": "system"
+        },
+        {
+            "source": "programme",
+            "relation": "encompass",
+            "target": "process"
+        },
+        {
+            "source": "who",
+            "relation": "develop",
+            "target": "lump"
+        },
+        {
+            "source": "Test",
+            "relation": "need",
+            "target": "providers"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "call"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "responsibility"
+        },
+        {
+            "source": "precursor",
+            "relation": "detect",
+            "target": "Potential"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "signs"
+        },
+        {
+            "source": "who",
+            "relation": "screen",
+            "target": "positive"
+        },
+        {
+            "source": "most",
+            "relation": "have",
+            "target": "cancer"
+        },
+        {
+            "source": "those",
+            "relation": "require",
+            "target": "test"
+        },
+        {
+            "source": "diagnosis",
+            "relation": "provide",
+            "target": "foundation"
+        },
+        {
+            "source": "approach",
+            "relation": "allow",
+            "target": "access"
+        },
+        {
+            "source": "analysis",
+            "relation": "identify",
+            "target": "gaps"
+        },
+        {
+            "source": "capacity",
+            "relation": "limit",
+            "target": "Focus"
+        },
+        {
+            "source": "\u2022",
+            "relation": "reduce",
+            "target": "delays"
+        },
+        {
+            "source": "that",
+            "relation": "have",
+            "target": "rates"
+        },
+        {
+            "source": "reducing",
+            "relation": "have",
+            "target": "impact"
+        },
+        {
+            "source": "who",
+            "relation": "experience",
+            "target": "delay"
+        },
+        {
+            "source": "patients",
+            "relation": "experience",
+            "target": "likelihood"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "delays"
+        },
+        {
+            "source": "improving",
+            "relation": "improve",
+            "target": "outcomes"
+        },
+        {
+            "source": "Examples",
+            "relation": "include",
+            "target": "cancers"
+        },
+        {
+            "source": "vider",
+            "relation": "have",
+            "target": "index"
+        },
+        {
+            "source": "patients",
+            "relation": "receive",
+            "target": "tests"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "imaging"
+        },
+        {
+            "source": "performed",
+            "relation": "include",
+            "target": "tests"
+        },
+        {
+            "source": "patient",
+            "relation": "receive",
+            "target": "examinations"
+        },
+        {
+            "source": "Guide",
+            "relation": "require",
+            "target": "treatment"
+        },
+        {
+            "source": "person",
+            "relation": "require",
+            "target": "treatment"
+        },
+        {
+            "source": "diagnosis",
+            "relation": "require",
+            "target": "access"
+        },
+        {
+            "source": "management",
+            "relation": "require",
+            "target": "approach"
+        },
+        {
+            "source": "loss",
+            "relation": "mize",
+            "target": "effectiveness"
+        },
+        {
+            "source": "delay",
+            "relation": "encompass",
+            "target": "abandonment"
+        },
+        {
+            "source": "individuals",
+            "relation": "seek",
+            "target": "care"
+        },
+        {
+            "source": "literacy",
+            "relation": "comprise",
+            "target": "skills"
+        },
+        {
+            "source": "that",
+            "relation": "determine",
+            "target": "motivation"
+        },
+        {
+            "source": "uals",
+            "relation": "gain",
+            "target": "access"
+        },
+        {
+            "source": "norms",
+            "relation": "impact",
+            "target": "behaviour"
+        },
+        {
+            "source": "Client",
+            "relation": "provide",
+            "target": "picture"
+        },
+        {
+            "source": "services",
+            "relation": "deter",
+            "target": "patients"
+        },
+        {
+            "source": "women",
+            "relation": "avoid",
+            "target": "assessment"
+        },
+        {
+            "source": "assessment",
+            "relation": "enter",
+            "target": "system"
+        },
+        {
+            "source": "they",
+            "relation": "lack",
+            "target": "capacity"
+        },
+        {
+            "source": "they",
+            "relation": "have",
+            "target": "cancer"
+        },
+        {
+            "source": "providers",
+            "relation": "see",
+            "target": "number"
+        },
+        {
+            "source": "providers",
+            "relation": "lack",
+            "target": "skills"
+        },
+        {
+            "source": "percentage",
+            "relation": "have",
+            "target": "programmes"
+        },
+        {
+            "source": "%",
+            "relation": "have",
+            "target": "pathways"
+        },
+        {
+            "source": "imaging",
+            "relation": "increase",
+            "target": "certainty"
+        },
+        {
+            "source": "Delays",
+            "relation": "arise",
+            "target": "lack"
+        },
+        {
+            "source": "absence",
+            "relation": "worsen",
+            "target": "communication"
+        },
+        {
+            "source": "who",
+            "relation": "receive",
+            "target": "diagnosis"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "inability"
+        },
+        {
+            "source": "WHO",
+            "relation": "ncd",
+            "target": "Survey"
+        },
+        {
+            "source": "morbidity",
+            "relation": "trigger",
+            "target": "fears"
+        },
+        {
+            "source": "Guide",
+            "relation": "strengthen",
+            "target": "diagnosis"
+        },
+        {
+            "source": "STRENGTHENING",
+            "relation": "require",
+            "target": "understanding"
+        },
+        {
+            "source": "Leadership",
+            "relation": "involve",
+            "target": "development"
+        },
+        {
+            "source": "NCCPs",
+            "relation": "include",
+            "target": "guidelines"
+        },
+        {
+            "source": "access",
+            "relation": "improve",
+            "target": "capacity"
+        },
+        {
+            "source": "\u2022",
+            "relation": "improve",
+            "target": "capacity"
+        },
+        {
+            "source": "distribution",
+            "relation": "impact",
+            "target": "access"
+        },
+        {
+            "source": "Accreditation",
+            "relation": "improve",
+            "target": "availability"
+        },
+        {
+            "source": "action",
+            "relation": "facilitate",
+            "target": "diagnosis"
+        },
+        {
+            "source": "INTERVENTIONS",
+            "relation": "enable",
+            "target": "tation"
+        },
+        {
+            "source": "they",
+            "relation": "report",
+            "target": "what"
+        },
+        {
+            "source": "Feedback",
+            "relation": "include",
+            "target": "location"
+        },
+        {
+            "source": "messages",
+            "relation": "include",
+            "target": "awareness"
+        },
+        {
+            "source": "that",
+            "relation": "send",
+            "target": "cancer"
+        },
+        {
+            "source": "evaluation",
+            "relation": "increase",
+            "target": "likelihood"
+        },
+        {
+            "source": "symptoms",
+            "relation": "represent",
+            "target": "cancer"
+        },
+        {
+            "source": "that",
+            "relation": "heal",
+            "target": "Pain"
+        },
+        {
+            "source": "People",
+            "relation": "seek",
+            "target": "attention"
+        },
+        {
+            "source": "survivors",
+            "relation": "play",
+            "target": "role"
+        },
+        {
+            "source": "study",
+            "relation": "engage",
+            "target": "nurses"
+        },
+        {
+            "source": "Guide",
+            "relation": "have",
+            "target": "effects"
+        },
+        {
+            "source": "Gnosis",
+            "relation": "have",
+            "target": "effects"
+        },
+        {
+            "source": "awareness",
+            "relation": "include",
+            "target": "awareness"
+        },
+        {
+            "source": "Step",
+            "relation": "improve",
+            "target": "capacity"
+        },
+        {
+            "source": "level",
+            "relation": "have",
+            "target": "role"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "literacy"
+        },
+        {
+            "source": "Providers",
+            "relation": "play",
+            "target": "role"
+        },
+        {
+            "source": "interventions",
+            "relation": "include",
+            "target": "counselling"
+        },
+        {
+            "source": "Providers",
+            "relation": "receive",
+            "target": "skills"
+        },
+        {
+            "source": "that",
+            "relation": "enable",
+            "target": "providers"
+        },
+        {
+            "source": "pre-",
+            "relation": "sent",
+            "target": "approach"
+        },
+        {
+            "source": "settings",
+            "relation": "require",
+            "target": "referrals"
+        },
+        {
+            "source": "interventions",
+            "relation": "develop",
+            "target": "protocols"
+        },
+        {
+            "source": "Pen",
+            "relation": "sensitize",
+            "target": "providers"
+        },
+        {
+            "source": "use",
+            "relation": "reduce",
+            "target": "risk"
+        },
+        {
+            "source": "mechanisms",
+            "relation": "reduce",
+            "target": "delays"
+        },
+        {
+            "source": "that",
+            "relation": "facilitate",
+            "target": "access"
+        },
+        {
+            "source": "systems",
+            "relation": "improve",
+            "target": "communication"
+        },
+        {
+            "source": "providers",
+            "relation": "document",
+            "target": "information"
+        },
+        {
+            "source": "engagement",
+            "relation": "improve",
+            "target": "awareness"
+        },
+        {
+            "source": "engagement",
+            "relation": "improve",
+            "target": "referral"
+        },
+        {
+            "source": "fucntions",
+            "relation": "endoscopy",
+            "target": "Treatment"
+        },
+        {
+            "source": "facilities",
+            "relation": "endoscopy",
+            "target": "coordinate"
+        },
+        {
+            "source": "who",
+            "relation": "complete",
+            "target": "treatment"
+        },
+        {
+            "source": "Patients",
+            "relation": "receive",
+            "target": "services"
+        },
+        {
+            "source": "patient",
+            "relation": "understand",
+            "target": "situation"
+        },
+        {
+            "source": "Communication",
+            "relation": "include",
+            "target": "estimate"
+        },
+        {
+            "source": "Communication",
+            "relation": "include",
+            "target": "options"
+        },
+        {
+            "source": "staff",
+            "relation": "contact",
+            "target": "patients"
+        },
+        {
+            "source": "they",
+            "relation": "have",
+            "target": "difficulty"
+        },
+        {
+            "source": "tioner",
+            "relation": "know",
+            "target": "answers"
+        },
+        {
+            "source": "who",
+            "relation": "know",
+            "target": "them"
+        },
+        {
+            "source": "type",
+            "relation": "have",
+            "target": "potential"
+        },
+        {
+            "source": "Facilities",
+            "relation": "utilize",
+            "target": "variety"
+        },
+        {
+            "source": "that",
+            "relation": "limit",
+            "target": "access"
+        },
+        {
+            "source": "that",
+            "relation": "exacerbate",
+            "target": "barriers"
+        },
+        {
+            "source": "messaging",
+            "relation": "facilitate",
+            "target": "adherence"
+        },
+        {
+            "source": "Summary",
+            "relation": "improve",
+            "target": "literacy"
+        },
+        {
+            "source": "evaluation",
+            "relation": "improve",
+            "target": "capacity"
+        },
+        {
+            "source": "evaluation",
+            "relation": "improve",
+            "target": "coordination"
+        },
+        {
+            "source": "tests",
+            "relation": "develop",
+            "target": "mechanisms"
+        },
+        {
+            "source": "tests",
+            "relation": "develop",
+            "target": "Access"
+        },
+        {
+            "source": "barriers",
+            "relation": "improve",
+            "target": "communication"
+        },
+        {
+            "source": "Monitoring",
+            "relation": "incorporate",
+            "target": "improvement"
+        },
+        {
+            "source": "that",
+            "relation": "link",
+            "target": "data"
+        },
+        {
+            "source": "Data",
+            "relation": "direct",
+            "target": "making"
+        },
+        {
+            "source": "survey",
+            "relation": "provide",
+            "target": "data"
+        },
+        {
+            "source": "evaluation",
+            "relation": "assess",
+            "target": "progress"
+        },
+        {
+            "source": "evaluation",
+            "relation": "include",
+            "target": "diagnosis"
+        },
+        {
+            "source": "that",
+            "relation": "provide",
+            "target": "knowledge"
+        },
+        {
+            "source": "patients",
+            "relation": "get",
+            "target": "confirmation"
+        },
+        {
+            "source": "who",
+            "relation": "get",
+            "target": "diagnosis"
+        },
+        {
+            "source": "who",
+            "relation": "get",
+            "target": "treatment"
+        },
+        {
+            "source": "%",
+            "relation": "initiate",
+            "target": "treatment"
+        },
+        {
+            "source": "Guide",
+            "relation": "lose",
+            "target": "lives"
+        },
+        {
+            "source": "Guide",
+            "relation": "lose",
+            "target": "disability"
+        },
+        {
+            "source": "diagnosis",
+            "relation": "improve",
+            "target": "outcomes"
+        },
+        {
+            "source": "strategies",
+            "relation": "improve",
+            "target": "outcomes"
+        },
+        {
+            "source": "that",
+            "relation": "mandate",
+            "target": "resources"
+        },
+        {
+            "source": "approach",
+            "relation": "include",
+            "target": "empowerment"
+        },
+        {
+            "source": "capacity",
+            "relation": "improve",
+            "target": "mechanisms"
+        },
+        {
+            "source": "improving",
+            "relation": "overcome",
+            "target": "barriers"
+        },
+        {
+            "source": "Lyon",
+            "relation": "access",
+            "target": "1"
+        },
+        {
+            "source": "http://globocan.iarc.fr",
+            "relation": "access",
+            "target": "1"
+        },
+        {
+            "source": "Geneva",
+            "relation": "access",
+            "target": "15"
+        },
+        {
+            "source": "Geneva",
+            "relation": "access",
+            "target": "1"
+        },
+        {
+            "source": "model",
+            "relation": "bridge",
+            "target": "divide"
+        },
+        {
+            "source": "EP",
+            "relation": "improve",
+            "target": "quality"
+        },
+        {
+            "source": "journal",
+            "relation": "have",
+            "target": "points"
+        },
+        {
+            "source": "disciplines",
+            "relation": "assign",
+            "target": "sciences"
+        },
+        {
+            "source": "i",
+            "relation": "nauk",
+            "target": "zdrowiu"
+        },
+        {
+            "source": "which",
+            "relation": "permit",
+            "target": "use"
+        },
+        {
+            "source": "factors",
+            "relation": "include",
+            "target": "age"
+        },
+        {
+            "source": "Symptoms",
+            "relation": "include",
+            "target": "urination"
+        },
+        {
+            "source": "article",
+            "relation": "present",
+            "target": "state"
+        },
+        {
+            "source": "number",
+            "relation": "reach",
+            "target": "billion"
+        },
+        {
+            "source": "patients",
+            "relation": "report",
+            "target": "knowledge"
+        },
+        {
+            "source": "it",
+            "relation": "enhance",
+            "target": "lipogenesis"
+        },
+        {
+            "source": "it",
+            "relation": "facilitate",
+            "target": "transport"
+        },
+        {
+            "source": "it",
+            "relation": "facilitate",
+            "target": "glycogen"
+        },
+        {
+            "source": "insulin",
+            "relation": "exhibit",
+            "target": "activity"
+        },
+        {
+            "source": "It",
+            "relation": "affect",
+            "target": "%"
+        },
+        {
+            "source": "Autoantibodies",
+            "relation": "antibodie",
+            "target": "autoantibodies"
+        },
+        {
+            "source": "cell",
+            "relation": "antibodie",
+            "target": "autoantibodies"
+        },
+        {
+            "source": "It",
+            "relation": "affect",
+            "target": "individuals"
+        },
+        {
+            "source": "diabetes",
+            "relation": "affect",
+            "target": "adults"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "onset"
+        },
+        {
+            "source": "syndromes",
+            "relation": "include",
+            "target": "syndrome"
+        },
+        {
+            "source": "diseases",
+            "relation": "include",
+            "target": "glucagonoma"
+        },
+        {
+            "source": "group",
+            "relation": "include",
+            "target": "states"
+        },
+        {
+            "source": "changes",
+            "relation": "suggest",
+            "target": "suspicion"
+        },
+        {
+            "source": "onset",
+            "relation": "pose",
+            "target": "condition"
+        },
+        {
+            "source": "body",
+            "relation": "lose",
+            "target": "balance"
+        },
+        {
+            "source": "Consequences",
+            "relation": "include",
+            "target": "comas"
+        },
+        {
+            "source": "Symptoms",
+            "relation": "include",
+            "target": "hunger"
+        },
+        {
+            "source": "results",
+            "relation": "increase",
+            "target": "osmolality"
+        },
+        {
+            "source": "factors",
+            "relation": "include",
+            "target": "infections"
+        },
+        {
+            "source": "changes",
+            "relation": "increase",
+            "target": "susceptibility"
+        },
+        {
+            "source": "macroangiopathy",
+            "relation": "include",
+            "target": "changes"
+        },
+        {
+            "source": "Microangiopathies",
+            "relation": "include",
+            "target": "retinopathy"
+        },
+        {
+            "source": "It",
+            "relation": "involve",
+            "target": "damage"
+        },
+        {
+            "source": "stage",
+            "relation": "involve",
+            "target": "microalbuminuria"
+        },
+        {
+            "source": "changes",
+            "relation": "include",
+            "target": "sclerosis"
+        },
+        {
+            "source": "predispositions",
+            "relation": "play",
+            "target": "roles"
+        },
+        {
+            "source": "that",
+            "relation": "affect",
+            "target": "quality"
+        },
+        {
+            "source": "form",
+            "relation": "affect",
+            "target": "majority"
+        },
+        {
+            "source": "group",
+            "relation": "include",
+            "target": "mononeuropathies"
+        },
+        {
+            "source": "disorders",
+            "relation": "occur",
+            "target": "hypoglycemia"
+        },
+        {
+            "source": "Types",
+            "relation": "include",
+            "target": "glucose"
+        },
+        {
+            "source": "we",
+            "relation": "include",
+            "target": "measurement"
+        },
+        {
+            "source": "changes",
+            "relation": "have",
+            "target": "effect"
+        },
+        {
+            "source": "diabetes",
+            "relation": "require",
+            "target": "initiation"
+        },
+        {
+            "source": "administration",
+            "relation": "plan",
+            "target": "patterns"
+        },
+        {
+            "source": "treatment",
+            "relation": "involve",
+            "target": "medications"
+        },
+        {
+            "source": "These",
+            "relation": "include",
+            "target": "metformin"
+        },
+        {
+            "source": "11",
+            "relation": "inhibit",
+            "target": "activity"
+        },
+        {
+            "source": "11",
+            "relation": "inhibit",
+            "target": "32,33"
+        },
+        {
+            "source": "that",
+            "relation": "break",
+            "target": "polysaccharides"
+        },
+        {
+            "source": "benefits",
+            "relation": "include",
+            "target": "reduction"
+        },
+        {
+            "source": "benefits",
+            "relation": "include",
+            "target": "frequency"
+        },
+        {
+            "source": "benefits",
+            "relation": "include",
+            "target": "34,35"
+        },
+        {
+            "source": "Consuming",
+            "relation": "reduce",
+            "target": "risk"
+        },
+        {
+            "source": "consumption",
+            "relation": "have",
+            "target": "effect"
+        },
+        {
+            "source": "Consuming",
+            "relation": "have",
+            "target": "a"
+        },
+        {
+            "source": "Consuming",
+            "relation": "have",
+            "target": "impact"
+        },
+        {
+            "source": "menu",
+            "relation": "play",
+            "target": "role"
+        },
+        {
+            "source": "which",
+            "relation": "reduce",
+            "target": "costs"
+        },
+        {
+            "source": "disability",
+            "relation": "require",
+            "target": "care"
+        },
+        {
+            "source": "people",
+            "relation": "maintain",
+            "target": "condition"
+        },
+        {
+            "source": "Conceptalization",
+            "relation": "check",
+            "target": "Mado\u0144"
+        },
+        {
+            "source": "Statement",
+            "relation": "receive",
+            "target": "funding"
+        },
+        {
+            "source": "research",
+            "relation": "receive",
+            "target": "funding"
+        },
+        {
+            "source": "Conflicts",
+            "relation": "declare",
+            "target": "conflict"
+        },
+        {
+            "source": "J",
+            "relation": "diabete",
+            "target": "classification"
+        },
+        {
+            "source": "Diagnosis",
+            "relation": "diabete",
+            "target": "mellitus"
+        },
+        {
+            "source": "management",
+            "relation": "see",
+            "target": "page"
+        },
+        {
+            "source": "management",
+            "relation": "see",
+            "target": "item"
+        },
+        {
+            "source": "X",
+            "relation": "give",
+            "target": "transfusions"
+        },
+        {
+            "source": "transfusions",
+            "relation": "decrease",
+            "target": "risk"
+        },
+        {
+            "source": "X",
+            "relation": "give",
+            "target": "saline"
+        },
+        {
+            "source": "patient",
+            "relation": "take",
+            "target": "fluids"
+        },
+        {
+            "source": "that",
+            "relation": "follow",
+            "target": "defervescence"
+        },
+        {
+            "source": "Patients",
+            "relation": "give",
+            "target": "colloids"
+        },
+        {
+            "source": "person",
+            "relation": "lose",
+            "target": "fluid"
+        },
+        {
+            "source": "\u2022",
+            "relation": "\u2022",
+            "target": "fontanel"
+        },
+        {
+            "source": "Everyone",
+            "relation": "use",
+            "target": "repellent"
+        },
+        {
+            "source": "that",
+            "relation": "hold",
+            "target": "water"
+        },
+        {
+            "source": "you",
+            "relation": "evaluate",
+            "target": "patients"
+        },
+        {
+            "source": "you",
+            "relation": "evaluate",
+            "target": "Order"
+        },
+        {
+            "source": "Management",
+            "relation": "have",
+            "target": "signs"
+        },
+        {
+            "source": "patient",
+            "relation": "have",
+            "target": "signs"
+        },
+        {
+            "source": "tolerating",
+            "relation": "stop",
+            "target": "fluids"
+        },
+        {
+            "source": "B1",
+            "relation": "continue",
+            "target": "IV"
+        },
+        {
+            "source": "B1",
+            "relation": "continue",
+            "target": "solution"
+        },
+        {
+            "source": "Dengue",
+            "relation": "obtain",
+            "target": "access"
+        },
+        {
+            "source": "Watch",
+            "relation": "encourage",
+            "target": "intake"
+        },
+        {
+            "source": "patient",
+            "relation": "tolerate",
+            "target": "intake"
+        },
+        {
+            "source": "kg",
+            "relation": "dose",
+            "target": "Improvement"
+        },
+        {
+            "source": "Signs",
+            "relation": "\u22651000",
+            "target": "IU"
+        },
+        {
+            "source": "Signs",
+            "relation": "\u22651000",
+            "target": "-"
+        },
+        {
+            "source": "Signs",
+            "relation": "\u22651000",
+            "target": "infection"
+        },
+        {
+            "source": "Signs",
+            "relation": "\u22651000",
+            "target": "conditions"
+        },
+        {
+            "source": "Absence",
+            "relation": "\u2022",
+            "target": "signs"
+        },
+        {
+            "source": "volumes",
+            "relation": "exacerbate",
+            "target": "acidosis"
+        },
+        {
+            "source": "acidosis",
+            "relation": "contain",
+            "target": "sodium"
+        },
+        {
+            "source": "Dextrans",
+            "relation": "exacerbate",
+            "target": "rates"
+        },
+        {
+            "source": "that",
+            "relation": "differentiate",
+            "target": "them"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "s"
+        },
+        {
+            "source": "ving",
+            "relation": "take",
+            "target": "cognizance"
+        },
+        {
+            "source": "disease",
+            "relation": "result",
+            "target": "dem"
+        },
+        {
+            "source": "flow",
+            "relation": "increase",
+            "target": "three"
+        },
+        {
+            "source": "increase",
+            "relation": "occur",
+            "target": "m"
+        },
+        {
+            "source": "al",
+            "relation": "rest",
+            "target": "flow"
+        },
+        {
+            "source": "patients",
+            "relation": "have",
+            "target": "ischaem"
+        },
+        {
+            "source": "patients",
+            "relation": "have",
+            "target": "ia"
+        },
+        {
+            "source": "patients",
+            "relation": "have",
+            "target": "angina"
+        },
+        {
+            "source": "dem",
+            "relation": "outstrip",
+            "target": "supply"
+        },
+        {
+            "source": "Rupture",
+            "relation": "initiate",
+            "target": "cascade"
+        },
+        {
+            "source": "Rupture",
+            "relation": "initiate",
+            "target": "5"
+        },
+        {
+            "source": "occlusion",
+            "relation": "occur",
+            "target": "exists"
+        },
+        {
+            "source": "I",
+            "relation": "cause",
+            "target": "angina"
+        },
+        {
+            "source": "Inability",
+            "relation": "carry",
+            "target": "activity"
+        },
+        {
+            "source": "alters",
+            "relation": "leave",
+            "target": "compliance"
+        },
+        {
+            "source": "Serum",
+            "relation": "urate",
+            "target": "ECG"
+        },
+        {
+            "source": "bulatory",
+            "relation": "demonstrate",
+            "target": "episodes"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "m"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "factors"
+        },
+        {
+            "source": "stenosis",
+            "relation": "\u2022",
+            "target": "BP"
+        },
+        {
+            "source": "It",
+            "relation": "allow",
+            "target": "localization"
+        },
+        {
+            "source": "treatment",
+            "relation": "have",
+            "target": "goals"
+        },
+        {
+            "source": "i",
+            "relation": "prove",
+            "target": "expectancy"
+        },
+        {
+            "source": "which",
+            "relation": "improve",
+            "target": "quality"
+        },
+        {
+            "source": "these",
+            "relation": "include",
+            "target": "medications"
+        },
+        {
+            "source": "attention",
+            "relation": "identify",
+            "target": "conditions"
+        },
+        {
+            "source": "patients",
+            "relation": "tolerate",
+            "target": "blockers"
+        },
+        {
+            "source": "who",
+            "relation": "require",
+            "target": "insulin"
+        },
+        {
+            "source": "antagonists",
+            "relation": "treat",
+            "target": "rtension"
+        },
+        {
+            "source": "antagonists",
+            "relation": "decrease",
+            "target": "resistance"
+        },
+        {
+            "source": "All",
+            "relation": "cause",
+            "target": "dilatation"
+        },
+        {
+            "source": "antagonists",
+            "relation": "relieve",
+            "target": "angina"
+        },
+        {
+            "source": "antagonists",
+            "relation": "decrease",
+            "target": "demand"
+        },
+        {
+            "source": "antagonists",
+            "relation": "reduce",
+            "target": "demand"
+        },
+        {
+            "source": "il",
+            "relation": "reduce",
+            "target": "demand"
+        },
+        {
+            "source": "gonists",
+            "relation": "have",
+            "target": "potential"
+        },
+        {
+            "source": "who",
+            "relation": "develop",
+            "target": "effects"
+        },
+        {
+            "source": "They",
+            "relation": "relieve",
+            "target": "spasm"
+        },
+        {
+            "source": "that",
+            "relation": "increase",
+            "target": "dem"
+        },
+        {
+            "source": "which",
+            "relation": "slow",
+            "target": "conduction"
+        },
+        {
+            "source": "patients",
+            "relation": "give",
+            "target": "ate"
+        },
+        {
+            "source": "angina",
+            "relation": "give",
+            "target": "ate"
+        },
+        {
+            "source": "which",
+            "relation": "prevent",
+            "target": "tolerance"
+        },
+        {
+            "source": "Table",
+            "relation": "effect",
+            "target": "h"
+        },
+        {
+            "source": "Table",
+            "relation": "effect",
+            "target": "g"
+        },
+        {
+            "source": "Table",
+            "relation": "effect",
+            "target": "/"
+        },
+        {
+            "source": "i",
+            "relation": "prove",
+            "target": "tolerance"
+        },
+        {
+            "source": "mononitrate",
+            "relation": "increase",
+            "target": "e"
+        },
+        {
+            "source": "nitrates",
+            "relation": "produce",
+            "target": "fects"
+        },
+        {
+            "source": "trials",
+            "relation": "perform",
+            "target": "ed"
+        },
+        {
+            "source": "al",
+            "relation": "leave",
+            "target": "function"
+        },
+        {
+            "source": "LAD",
+            "relation": "have",
+            "target": "diabetes"
+        },
+        {
+            "source": "clinicians",
+            "relation": "ust",
+            "target": "balance"
+        },
+        {
+            "source": "Aspirin",
+            "relation": "exert",
+            "target": "effect"
+        },
+        {
+            "source": "i",
+            "relation": "prove",
+            "target": "ortality"
+        },
+        {
+            "source": "statins",
+            "relation": "exhibit",
+            "target": "properties"
+        },
+        {
+            "source": "which",
+            "relation": "modify",
+            "target": "process"
+        },
+        {
+            "source": "measures",
+            "relation": "diabete",
+            "target": "Ministry"
+        },
+        {
+            "source": "control",
+            "relation": "provide",
+            "target": "increases"
+        },
+        {
+            "source": "factors",
+            "relation": "diabete",
+            "target": "m"
+        },
+        {
+            "source": "treatment",
+            "relation": "affect",
+            "target": "e"
+        },
+        {
+            "source": "physician",
+            "relation": "assess",
+            "target": "patient"
+        },
+        {
+            "source": "physician",
+            "relation": "assess",
+            "target": "understanding"
+        },
+        {
+            "source": "reduction",
+            "relation": "reduce",
+            "target": "risk"
+        },
+        {
+            "source": "reduction",
+            "relation": "reduce",
+            "target": "factors"
+        },
+        {
+            "source": "Strategies",
+            "relation": "include",
+            "target": "a."
+        },
+        {
+            "source": "training",
+            "relation": "improve",
+            "target": "pressure"
+        },
+        {
+            "source": "Patients",
+            "relation": "have",
+            "target": "evaluation"
+        },
+        {
+            "source": "factors",
+            "relation": "influence",
+            "target": "length"
+        },
+        {
+            "source": "patient",
+            "relation": "decrease",
+            "target": "level"
+        },
+        {
+            "source": "patient",
+            "relation": "develop",
+            "target": "illnesses"
+        },
+        {
+            "source": "severity",
+            "relation": "worsen",
+            "target": "angina"
+        },
+        {
+            "source": "who",
+            "relation": "need",
+            "target": "support"
+        },
+        {
+            "source": "education",
+            "relation": "perform",
+            "target": "ed"
+        },
+        {
+            "source": "patients",
+            "relation": "leave",
+            "target": "fraction"
+        },
+        {
+            "source": "patients",
+            "relation": "leave",
+            "target": "zones"
+        },
+        {
+            "source": "fraction",
+            "relation": "\u2264",
+            "target": "zones"
+        },
+        {
+            "source": "patients",
+            "relation": "alternate",
+            "target": "evaluations"
+        },
+        {
+            "source": "ent",
+            "relation": "include",
+            "target": "control"
+        },
+        {
+            "source": "disease",
+            "relation": "include",
+            "target": "control"
+        },
+        {
+            "source": "that",
+            "relation": "include",
+            "target": "segment"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "CAD"
+        },
+        {
+            "source": "who",
+            "relation": "fail",
+            "target": "management"
+        },
+        {
+            "source": "syndromes",
+            "relation": "share",
+            "target": "rupture"
+        },
+        {
+            "source": "It",
+            "relation": "include",
+            "target": "presentations"
+        },
+        {
+            "source": "term",
+            "relation": "ply",
+            "target": "situation"
+        },
+        {
+            "source": "History",
+            "relation": "focus",
+            "target": "factors"
+        },
+        {
+            "source": "ents",
+            "relation": "include",
+            "target": "location"
+        },
+        {
+            "source": "which",
+            "relation": "mimic",
+            "target": "syndrome"
+        },
+        {
+            "source": "Signs",
+            "relation": "increase",
+            "target": "spicion"
+        },
+        {
+            "source": "those",
+            "relation": "i.e",
+            "target": "ECG"
+        },
+        {
+            "source": "ECG",
+            "relation": "show",
+            "target": "changes"
+        },
+        {
+            "source": "Development",
+            "relation": "prompt",
+            "target": "evaluation"
+        },
+        {
+            "source": "markers",
+            "relation": "demonstrate",
+            "target": "utility"
+        },
+        {
+            "source": "either",
+            "relation": "detect",
+            "target": "injury"
+        },
+        {
+            "source": "levels",
+            "relation": "rem",
+            "target": "ain"
+        },
+        {
+            "source": "Table",
+            "relation": "change",
+            "target": "depression"
+        },
+        {
+            "source": "ECG",
+            "relation": "change",
+            "target": "depression"
+        },
+        {
+            "source": "Table",
+            "relation": "strain",
+            "target": "failure"
+        },
+        {
+            "source": "Obstructive",
+            "relation": "disease",
+            "target": "Anxiety"
+        },
+        {
+            "source": "that",
+            "relation": "present",
+            "target": "allenge"
+        },
+        {
+            "source": "Patients",
+            "relation": "require",
+            "target": "hospitalisation"
+        },
+        {
+            "source": "blockers",
+            "relation": "contraindicate",
+            "target": "Nifedipine"
+        },
+        {
+            "source": "Lipid",
+            "relation": "lower",
+            "target": "therapy"
+        },
+        {
+            "source": "classes",
+            "relation": "show",
+            "target": "substantial"
+        },
+        {
+            "source": "classes",
+            "relation": "show",
+            "target": "benefit"
+        },
+        {
+            "source": "tors",
+            "relation": "represent",
+            "target": "pathway"
+        },
+        {
+            "source": "m",
+            "relation": "have",
+            "target": "pain"
+        },
+        {
+            "source": "patients",
+            "relation": "receive",
+            "target": "therapy"
+        },
+        {
+            "source": "interventions",
+            "relation": "show",
+            "target": "utility"
+        },
+        {
+            "source": "interventions",
+            "relation": "show",
+            "target": "use"
+        },
+        {
+            "source": "All",
+            "relation": "act",
+            "target": "milieu"
+        },
+        {
+            "source": "diagnosis",
+            "relation": "require",
+            "target": "presence"
+        },
+        {
+            "source": "mation",
+            "relation": "require",
+            "target": "hours"
+        },
+        {
+            "source": "that",
+            "relation": "last",
+            "target": "seconds"
+        },
+        {
+            "source": "Table",
+            "relation": "involve",
+            "target": "V1"
+        },
+        {
+            "source": "Strategies",
+            "relation": "include",
+            "target": "1"
+        },
+        {
+            "source": "MI",
+            "relation": "represent",
+            "target": "event"
+        },
+        {
+            "source": "Therapy",
+            "relation": "consist",
+            "target": "relief"
+        },
+        {
+            "source": "elevation",
+            "relation": "repeat",
+            "target": "ECG"
+        },
+        {
+            "source": "presence",
+            "relation": "reduce",
+            "target": "delay"
+        },
+        {
+            "source": "Eligibility",
+            "relation": "lead",
+            "target": "43"
+        },
+        {
+            "source": "Indications",
+            "relation": "include",
+            "target": "patients"
+        },
+        {
+            "source": "which",
+            "relation": "prevent",
+            "target": "production"
+        },
+        {
+            "source": "f",
+            "relation": "orm",
+            "target": "plex"
+        },
+        {
+            "source": "inistration",
+            "relation": "reduce",
+            "target": "mortality"
+        },
+        {
+            "source": "tachycardia",
+            "relation": "treat",
+            "target": "kg"
+        },
+        {
+            "source": "which",
+            "relation": "require",
+            "target": "pacing"
+        },
+        {
+            "source": "that",
+            "relation": "worsen",
+            "target": "function"
+        },
+        {
+            "source": "plications",
+            "relation": "include",
+            "target": "expansion"
+        },
+        {
+            "source": "angina",
+            "relation": "treat",
+            "target": "nitroglycerin"
+        },
+        {
+            "source": "Rehabilitation",
+            "relation": "concern",
+            "target": "facets"
+        },
+        {
+            "source": "Rehabilitation",
+            "relation": "concern",
+            "target": "Ministry"
+        },
+        {
+            "source": "angiography",
+            "relation": "perform",
+            "target": "ed"
+        },
+        {
+            "source": "ultim",
+            "relation": "perform",
+            "target": "ed"
+        },
+        {
+            "source": "evaluation",
+            "relation": "include",
+            "target": "aximal"
+        },
+        {
+            "source": "testing",
+            "relation": "perform",
+            "target": "ed"
+        },
+        {
+            "source": "Patients",
+            "relation": "educate",
+            "target": "cessation"
+        },
+        {
+            "source": "treatment",
+            "relation": "include",
+            "target": "aspirin"
+        },
+        {
+            "source": "indication",
+            "relation": "lead",
+            "target": "Organisation"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "profound"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "pact"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "families"
+        },
+        {
+            "source": "approaches",
+            "relation": "reduce",
+            "target": "m"
+        },
+        {
+            "source": "approaches",
+            "relation": "reduce",
+            "target": "odality"
+        },
+        {
+            "source": "m",
+            "relation": "eet",
+            "target": "ber"
+        },
+        {
+            "source": "PRINCIPLES",
+            "relation": "eet",
+            "target": "ber"
+        },
+        {
+            "source": "criteria",
+            "relation": "include",
+            "target": "1"
+        },
+        {
+            "source": "Screening",
+            "relation": "have",
+            "target": "effects"
+        },
+        {
+            "source": "Sm",
+            "relation": "oke",
+            "target": "Female"
+        },
+        {
+            "source": "NATIONAL",
+            "relation": "surveys",
+            "target": "87/92/98"
+        },
+        {
+            "source": "odification",
+            "relation": "retard",
+            "target": "ent"
+        },
+        {
+            "source": "ent",
+            "relation": "acknowledge",
+            "target": "facts"
+        },
+        {
+            "source": "disease",
+            "relation": "have",
+            "target": "aetiology"
+        },
+        {
+            "source": "factors",
+            "relation": "have",
+            "target": "effect"
+        },
+        {
+            "source": "we",
+            "relation": "deal",
+            "target": "factors"
+        },
+        {
+            "source": "Diet",
+            "relation": "smoke",
+            "target": "factor"
+        },
+        {
+            "source": "Post",
+            "relation": "menopause",
+            "target": "history"
+        },
+        {
+            "source": "Post",
+            "relation": "menopause",
+            "target": "yrs"
+        },
+        {
+            "source": "Patients",
+            "relation": "give",
+            "target": "priority"
+        },
+        {
+            "source": "pressure",
+            "relation": "show",
+            "target": "reductions"
+        },
+        {
+            "source": "study",
+            "relation": "confirm",
+            "target": "ed"
+        },
+        {
+            "source": "training",
+            "relation": "encompass",
+            "target": "aspects"
+        },
+        {
+            "source": "WHO",
+            "relation": "classification",
+            "target": "description"
+        },
+        {
+            "source": "sm",
+            "relation": "oke",
+            "target": "starts"
+        },
+        {
+            "source": "oking",
+            "relation": "increase",
+            "target": "risk"
+        },
+        {
+            "source": "PATTERN",
+            "relation": "show",
+            "target": "relationship"
+        },
+        {
+            "source": "consumption",
+            "relation": "show",
+            "target": "relationship"
+        },
+        {
+            "source": "levels",
+            "relation": "increase",
+            "target": "Ministry"
+        },
+        {
+            "source": "levels",
+            "relation": "increase",
+            "target": "63"
+        },
+        {
+            "source": "cholesterol",
+            "relation": "ain",
+            "target": "effect"
+        },
+        {
+            "source": "drinking",
+            "relation": "increase",
+            "target": "risk"
+        },
+        {
+            "source": "laboratory",
+            "relation": "take",
+            "target": "n"
+        },
+        {
+            "source": "ratio",
+            "relation": "indicate",
+            "target": "risk"
+        },
+        {
+            "source": "cholesterol",
+            "relation": "cause",
+            "target": "atherosclerosis"
+        },
+        {
+            "source": "lowering",
+            "relation": "reduce",
+            "target": "risk"
+        },
+        {
+            "source": "ACTIVITY",
+            "relation": "have",
+            "target": "effects"
+        },
+        {
+            "source": "inutes",
+            "relation": "cool",
+            "target": "phase"
+        },
+        {
+            "source": "cessation",
+            "relation": "encourage",
+            "target": "patient"
+        },
+        {
+            "source": "goal",
+            "relation": "min",
+            "target": "X"
+        },
+        {
+            "source": "goal",
+            "relation": "min",
+            "target": "/"
+        },
+        {
+            "source": "modification",
+            "relation": "add",
+            "target": "drug"
+        },
+        {
+            "source": "Oestrogen",
+            "relation": "consider",
+            "target": "those"
+        },
+        {
+            "source": "treatment",
+            "relation": "start",
+            "target": "ASA"
+        },
+        {
+            "source": "mg",
+            "relation": "consider",
+            "target": "therapy"
+        },
+        {
+            "source": "treatment",
+            "relation": "fibrate",
+            "target": "niacin"
+        },
+        {
+            "source": "principles",
+            "relation": "comprise",
+            "target": "combination"
+        },
+        {
+            "source": "project",
+            "relation": "have",
+            "target": "outcomes"
+        },
+        {
+            "source": "Finland",
+            "relation": "rank",
+            "target": "6th"
+        },
+        {
+            "source": "Mauritius",
+            "relation": "eet",
+            "target": "challenge"
+        },
+        {
+            "source": "Heart",
+            "relation": "beat",
+            "target": "number"
+        },
+        {
+            "source": "ente",
+            "relation": "propose",
+            "target": "stages"
+        },
+        {
+            "source": "who",
+            "relation": "substitute",
+            "target": "thinking"
+        },
+        {
+            "source": "Contemplators",
+            "relation": "evaluate",
+            "target": "pros"
+        },
+        {
+            "source": "People",
+            "relation": "enter",
+            "target": "programme"
+        },
+        {
+            "source": "People",
+            "relation": "enter",
+            "target": "cessation"
+        },
+        {
+            "source": "They",
+            "relation": "ve",
+            "target": "plan"
+        },
+        {
+            "source": "change",
+            "relation": "characterise",
+            "target": "stage"
+        },
+        {
+            "source": "individual",
+            "relation": "change",
+            "target": "behaviour"
+        },
+        {
+            "source": "programmes",
+            "relation": "consider",
+            "target": "months"
+        },
+        {
+            "source": "okers",
+            "relation": "demonstrate",
+            "target": "decrease"
+        },
+        {
+            "source": "mes",
+            "relation": "achieve",
+            "target": "m"
+        },
+        {
+            "source": "mes",
+            "relation": "achieve",
+            "target": "rates"
+        },
+        {
+            "source": "they",
+            "relation": "assess",
+            "target": "state"
+        },
+        {
+            "source": "Chart",
+            "relation": "have",
+            "target": "functions"
+        },
+        {
+            "source": "One",
+            "relation": "predict",
+            "target": "effect"
+        },
+        {
+            "source": "Centres",
+            "relation": "have",
+            "target": "apparatus"
+        },
+        {
+            "source": "i",
+            "relation": "ve",
+            "target": "treatment"
+        },
+        {
+            "source": "providers",
+            "relation": "follow",
+            "target": "Guidelines"
+        },
+        {
+            "source": "Primaquine",
+            "relation": "take",
+            "target": "slide"
+        },
+        {
+            "source": "Primaquine",
+            "relation": "take",
+            "target": "Treat"
+        },
+        {
+            "source": "case",
+            "relation": "take",
+            "target": "slide"
+        },
+        {
+            "source": "case",
+            "relation": "take",
+            "target": "Treat"
+        },
+        {
+            "source": "patient",
+            "relation": "have",
+            "target": "symptoms"
+        },
+        {
+            "source": "RDT",
+            "relation": "use",
+            "target": "Note"
+        },
+        {
+            "source": "case",
+            "relation": "do",
+            "target": "test"
+        },
+        {
+            "source": "case",
+            "relation": "do",
+            "target": "Positive"
+        },
+        {
+            "source": "Treat",
+            "relation": "treat",
+            "target": "AL"
+        },
+        {
+            "source": "Chloroquine",
+            "relation": "divide",
+            "target": "kg"
+        },
+        {
+            "source": "Chloroquine",
+            "relation": "divide",
+            "target": "2"
+        },
+        {
+            "source": "weight",
+            "relation": "divide",
+            "target": "kg"
+        },
+        {
+            "source": "weight",
+            "relation": "divide",
+            "target": "2"
+        },
+        {
+            "source": "Artemisinin",
+            "relation": "base",
+            "target": "Therapy"
+        },
+        {
+            "source": "Quinine",
+            "relation": "induce",
+            "target": "hypoglycemia"
+        },
+        {
+            "source": "AL",
+            "relation": "prevent",
+            "target": "transmission"
+        },
+        {
+            "source": "Children",
+            "relation": "give",
+            "target": "Primaquine"
+        },
+        {
+            "source": "women",
+            "relation": "require",
+            "target": "medicines"
+        },
+        {
+            "source": "women",
+            "relation": "give",
+            "target": "Primaquine"
+        },
+        {
+            "source": "Paracetamol",
+            "relation": "bring",
+            "target": "fever"
+        },
+        {
+            "source": "paracetamol",
+            "relation": "cure",
+            "target": "disease"
+        },
+        {
+            "source": "that",
+            "relation": "cause",
+            "target": "fever"
+        },
+        {
+            "source": "pack",
+            "relation": "give",
+            "target": "n"
+        },
+        {
+            "source": "patient",
+            "relation": "vomit",
+            "target": "dose"
+        },
+        {
+            "source": "proportion",
+            "relation": "exceed",
+            "target": "%"
+        },
+        {
+            "source": "parasite",
+            "relation": "acquire",
+            "target": "ability"
+        },
+        {
+            "source": "patient",
+            "relation": "get",
+            "target": "infection"
+        },
+        {
+            "source": "parasites",
+            "relation": "develop",
+            "target": "resistance"
+        },
+        {
+            "source": "ACT",
+            "relation": "contain",
+            "target": "drugs"
+        },
+        {
+            "source": "one",
+            "relation": "suspect",
+            "target": "resistance"
+        },
+        {
+            "source": "one",
+            "relation": "do",
+            "target": "What"
+        },
+        {
+            "source": "patient",
+            "relation": "have",
+            "target": "test"
+        },
+        {
+            "source": "drug",
+            "relation": "take",
+            "target": "n"
+        },
+        {
+            "source": "patient",
+            "relation": "have",
+            "target": "ction"
+        },
+        {
+            "source": "patient",
+            "relation": "complete",
+            "target": "treatment"
+        },
+        {
+            "source": "\uf0b7",
+            "relation": "ask",
+            "target": "patient"
+        },
+        {
+            "source": "\uf0b7",
+            "relation": "ask",
+            "target": "series"
+        },
+        {
+            "source": "patient",
+            "relation": "get",
+            "target": "drug"
+        },
+        {
+            "source": "patient",
+            "relation": "get",
+            "target": "t"
+        },
+        {
+            "source": "packing",
+            "relation": "check",
+            "target": "date"
+        },
+        {
+            "source": "\uf0b7",
+            "relation": "refer",
+            "target": "patient"
+        },
+        {
+            "source": "who",
+            "relation": "develop",
+            "target": "symptoms"
+        },
+        {
+            "source": "evidence",
+            "relation": "hyperthermia",
+            "target": "hyperparasitaemia"
+        },
+        {
+            "source": "MO",
+            "relation": "maintain",
+            "target": "liaison"
+        },
+        {
+            "source": "patient",
+            "relation": "get",
+            "target": "relief"
+        },
+        {
+            "source": "dehydration",
+            "relation": "parch",
+            "target": "skin"
+        },
+        {
+            "source": "management",
+            "relation": "require",
+            "target": "administration"
+        },
+        {
+            "source": "DMO",
+            "relation": "list",
+            "target": "facilities"
+        },
+        {
+            "source": "MO",
+            "relation": "develop",
+            "target": "links"
+        },
+        {
+            "source": "emergency",
+            "relation": "give",
+            "target": "complications"
+        },
+        {
+            "source": "patient",
+            "relation": "take",
+            "target": "medication"
+        },
+        {
+            "source": "rate",
+            "relation": "exceed",
+            "target": "kg"
+        },
+        {
+            "source": "patient",
+            "relation": "receive",
+            "target": "quinine"
+        },
+        {
+            "source": "Quinine",
+            "relation": "complete",
+            "target": "days"
+        },
+        {
+            "source": "patients",
+            "relation": "receive",
+            "target": "course"
+        },
+        {
+            "source": "who",
+            "relation": "receive",
+            "target": "therapy"
+        },
+        {
+            "source": "patients",
+            "relation": "receive",
+            "target": "weight"
+        },
+        {
+            "source": "which",
+            "relation": "risk",
+            "target": "hypoglycaemia"
+        },
+        {
+            "source": "patient",
+            "relation": "take",
+            "target": "therapy"
+        },
+        {
+            "source": "patient",
+            "relation": "take",
+            "target": "kg"
+        },
+        {
+            "source": "don\u2019ts",
+            "relation": "use",
+            "target": "corticosteroids"
+        },
+        {
+            "source": "i",
+            "relation": "ve",
+            "target": "authority"
+        },
+        {
+            "source": "effects",
+            "relation": "increase",
+            "target": "risk"
+        },
+        {
+            "source": "exposure",
+            "relation": "increase",
+            "target": "risk"
+        },
+        {
+            "source": "treatment",
+            "relation": "include",
+            "target": "creams"
+        },
+        {
+            "source": "Signs",
+            "relation": "include",
+            "target": "A"
+        },
+        {
+            "source": "Signs",
+            "relation": "include",
+            "target": "Es"
+        },
+        {
+            "source": "radiation",
+            "relation": "penetrate",
+            "target": "clouds"
+        },
+        {
+            "source": "organizations",
+            "relation": "recommend",
+            "target": "examination"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "cancer"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "fat"
+        },
+        {
+            "source": "These",
+            "relation": "include",
+            "target": "fisetin"
+        },
+        {
+            "source": "we",
+            "relation": "have",
+            "target": "studies"
+        },
+        {
+            "source": "supplementation",
+            "relation": "have",
+            "target": "impact"
+        },
+        {
+            "source": "it",
+            "relation": "make",
+            "target": "sense"
+        },
+        {
+            "source": "review",
+            "relation": "examine",
+            "target": "properties"
+        },
+        {
+            "source": "curcumin",
+            "relation": "have",
+            "target": "effects"
+        },
+        {
+            "source": "studies",
+            "relation": "support",
+            "target": "effects"
+        },
+        {
+            "source": "mechanisms",
+            "relation": "suggest",
+            "target": "usefulness"
+        },
+        {
+            "source": "studies",
+            "relation": "find",
+            "target": "rates"
+        },
+        {
+            "source": "who",
+            "relation": "eat",
+            "target": "foods"
+        },
+        {
+            "source": "studies",
+            "relation": "show",
+            "target": "benefit.[14"
+        },
+        {
+            "source": "They",
+            "relation": "show",
+            "target": "promise"
+        },
+        {
+            "source": "who",
+            "relation": "have",
+            "target": "history"
+        },
+        {
+            "source": "group",
+            "relation": "give",
+            "target": "mg"
+        },
+        {
+            "source": "who",
+            "relation": "get",
+            "target": "carotenoids"
+        },
+        {
+            "source": "Those",
+            "relation": "have",
+            "target": "risk"
+        },
+        {
+            "source": "It",
+            "relation": "appear",
+            "target": "damage"
+        },
+        {
+            "source": "clinicians",
+            "relation": "keep",
+            "target": "this"
+        },
+        {
+            "source": "C",
+            "relation": "have",
+            "target": "effects"
+        },
+        {
+            "source": "studies",
+            "relation": "support",
+            "target": "supplements"
+        },
+        {
+            "source": "nodular",
+            "relation": "have",
+            "target": "evidence"
+        },
+        {
+            "source": "data",
+            "relation": "indicate",
+            "target": "need"
+        },
+        {
+            "source": "which",
+            "relation": "include",
+            "target": "hypercalcemia"
+        },
+        {
+            "source": "fish",
+            "relation": "contain",
+            "target": "epigallocatechin-3"
+        },
+        {
+            "source": "fish",
+            "relation": "contain",
+            "target": "-"
+        },
+        {
+            "source": "fish",
+            "relation": "contain",
+            "target": "gallate"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "anti"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "-"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "inflammatory"
+        },
+        {
+            "source": "It",
+            "relation": "have",
+            "target": "properties.[14"
+        },
+        {
+            "source": "that",
+            "relation": "contain",
+            "target": "lot"
+        },
+        {
+            "source": "foods",
+            "relation": "consider",
+            "target": "intake"
+        },
+        {
+            "source": "\u2022",
+            "relation": "consider",
+            "target": "supplementation"
+        },
+        {
+            "source": "\u2022",
+            "relation": "consider",
+            "target": "curcumin"
+        },
+        {
+            "source": "diet",
+            "relation": "reduce",
+            "target": "occurrence"
+        },
+        {
+            "source": "CS",
+            "relation": "randomize",
+            "target": "trial"
+        },
+        {
+            "source": "P",
+            "relation": "apply",
+            "target": "solution"
+        },
+        {
+            "source": "It",
+            "relation": "produce",
+            "target": "hormones"
+        },
+        {
+            "source": "gland",
+            "relation": "produce",
+            "target": "thyroid"
+        },
+        {
+            "source": "which",
+            "relation": "stimulate",
+            "target": "gland"
+        },
+        {
+            "source": "gland",
+            "relation": "produce",
+            "target": "hormone"
+        },
+        {
+            "source": "thyroiditis",
+            "relation": "leukemia",
+            "target": "deficiency"
+        },
+        {
+            "source": "people",
+            "relation": "have",
+            "target": "symptoms"
+        },
+        {
+            "source": "Intolerance",
+            "relation": "include",
+            "target": "\u2022"
+        },
+        {
+            "source": "nails",
+            "relation": "\u2022",
+            "target": "swelling"
+        },
+        {
+            "source": "o",
+            "relation": "cause",
+            "target": "system"
+        },
+        {
+            "source": "Trauma",
+            "relation": "trigger",
+            "target": "condition"
+        },
+        {
+            "source": "person",
+            "relation": "lose",
+            "target": "consciousness"
+        },
+        {
+            "source": "Diagnosis",
+            "relation": "\u2022",
+            "target": "level"
+        },
+        {
+            "source": "Studies",
+            "relation": "show",
+            "target": "advantage"
+        },
+        {
+            "source": "o",
+            "relation": "cause",
+            "target": "loss"
+        },
+        {
+            "source": "body",
+            "relation": "produce",
+            "target": "hormone"
+        },
+        {
+            "source": "which",
+            "relation": "cause",
+            "target": "variety"
+        },
+        {
+            "source": "system",
+            "relation": "produce",
+            "target": "antibody"
+        },
+        {
+            "source": "that",
+            "relation": "stimulate",
+            "target": "production"
+        },
+        {
+            "source": "o",
+            "relation": "have",
+            "target": "o"
+        },
+        {
+            "source": "them",
+            "relation": "bulge",
+            "target": "causes"
+        },
+        {
+            "source": "It",
+            "relation": "release",
+            "target": "hormone"
+        },
+        {
+            "source": "which",
+            "relation": "cause",
+            "target": "gland"
+        },
+        {
+            "source": "gland",
+            "relation": "release",
+            "target": "hormone"
+        },
+        {
+            "source": "people",
+            "relation": "have",
+            "target": "trouble"
+        },
+        {
+            "source": "women",
+            "relation": "have",
+            "target": "periods"
+        },
+        {
+            "source": "women",
+            "relation": "have",
+            "target": "Diagnosis"
+        },
+        {
+            "source": "Radioiodine",
+            "relation": "destroy",
+            "target": "thyroid"
+        },
+        {
+            "source": "which",
+            "relation": "regulate",
+            "target": "balance"
+        },
+        {
+            "source": "it",
+            "relation": "block",
+            "target": "o"
+        },
+        {
+            "source": "Symptoms",
+            "relation": "have",
+            "target": "symptoms"
+        },
+        {
+            "source": "Feeling",
+            "relation": "beat",
+            "target": "Diagnosis"
+        },
+        {
+            "source": "someone",
+            "relation": "have",
+            "target": "inflammation"
+        },
+        {
+            "source": "Develop",
+            "relation": "do",
+            "target": "\u2022"
+        },
+        {
+            "source": "nodules",
+            "relation": "produce",
+            "target": "hormone"
+        },
+        {
+            "source": "person",
+            "relation": "develop",
+            "target": "hyperthyroidism"
+        },
+        {
+            "source": "nodules",
+            "relation": "absorb",
+            "target": "iodine"
+        }
+    ]
+}

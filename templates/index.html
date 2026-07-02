@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedVantage | Premium Medical AI Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='css/style.css') }}">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fas fa-microscope"></i>
+                <span>MedVantage<span>AI</span></span>
+            </div>
+            
+            <nav class="side-nav">
+                <div class="nav-group">
+                    <span class="group-title">Session</span>
+                    <button class="nav-item active"><i class="fas fa-comment-medical"></i> Chat</button>
+                    <button class="nav-item"><i class="fas fa-history"></i> History</button>
+                    <button class="nav-item"><i class="fas fa-file-medical"></i> Documents</button>
+                </div>
+                
+                <div class="nav-group">
+                    <span class="group-title">Analysis</span>
+                    <button class="nav-item"><i class="fas fa-chart-line"></i> Analytics</button>
+                    <button class="nav-item"><i class="fas fa-shield-virus"></i> Security</button>
+                </div>
+            </nav>
+            
+            <div class="user-profile">
+                <div class="avatar">U</div>
+                <div class="details">
+                    <span class="name">Guest User</span>
+                    <span class="status">Expert Mode</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="top-header">
+                <div class="page-title">
+                    <h1>Medical Intelligence Assistant</h1>
+                    <p>Powered by Llama 3.2 & RAG Engine</p>
+                </div>
+                <div class="header-actions">
+                    <div class="status-indicator">
+                        <span class="dot"></span>
+                        Ollama: Online
+                    </div>
+                </div>
+            </header>
+
+            <div class="chat-wrapper">
+                <div id="chat-history" class="chat-history">
+                    <!-- Welcome Message -->
+                    <div class="message system">
+                        <div class="msg-bubble">
+                            Welcome to MedVantage. I am your RAG-enabled medical assistant. Uploaded documents have been indexed and are ready for analysis.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="input-container">
+                    <div class="input-wrapper">
+                        <textarea id="user-input" placeholder="Ask a medical question based on your documents..." rows="1"></textarea>
+                        <button id="send-btn" class="send-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <div class="input-meta">
+                        <span>Top-K: 4</span>
+                        <span>Model: llama3.2:1b</span>
+                        <span>Vector Store: FAISS</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Panel: Metrics Dashboard -->
+        <aside class="metrics-panel">
+            <h3>Metrics Dashboard</h3>
+            <div id="metrics-content" class="metrics-container">
+                <div class="empty-metrics">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <p>Ask a question to see real-time performance metrics</p>
+                </div>
+            </div>
+            
+            <div class="citations-container">
+                <h3>Sources Found</h3>
+                <div id="citations-content">
+                    <div class="empty-citations">
+                        <p>No active citations</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', path='js/script.js') }}"></script>
+</body>
+</html>
